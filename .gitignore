@@ -1,0 +1,53 @@
+# ------------------------------------
+# 1. IGNORER LES FICHIERS DE CODE GÉNÉRÉS
+# ------------------------------------
+# Fichiers compilés (.pyc et .o)
+__pycache__/
+*.pyc
+*.o
+*.so
+
+# Dossiers d'environnements virtuels (votre .venv)
+.venv/
+venv/
+
+# Fichiers et dossiers Jupyter Notebooks
+# Ignore le dossier de sauvegarde temporaire
+.ipynb_checkpoints/
+
+# Fichiers de log et d'historique (Scratch & Consoles)
+*.log
+*.sqlite
+*history*
+/Scratches and Consoles/
+
+# ------------------------------------
+# 2. IGNORER LES ARTEFACTS DE SORTIE ET DE TRAITEMENT
+# ------------------------------------
+# Le dossier de résultat généré par le code
+# Contient les images stéganographiées (ex: image_secrete.png)
+/Resultats/
+# Autres formats d'images générés
+*.bmp
+*.png
+*.tiff
+
+# Dossier d'exportation HTML généré par l'IDE/Notebooks
+/Code/exportToHTML/
+
+# Dossier des modèles (sauf si vous voulez suivre les modèles)
+# Si 'models' contient des fichiers de configuration spécifiques ou des binaires volumineux :
+/models/
+
+# ------------------------------------
+# 3. IGNORER LES FICHIERS D'IDE ET DE SYSTÈME
+# ------------------------------------
+# IDE : VS Code
+.vscode/
+
+# IDE : PyCharm ou autres JetBrains
+.idea/
+
+# Fichiers de configuration de système d'exploitation
+.DS_Store    # macOS
+Thumbs.db    # Windows
